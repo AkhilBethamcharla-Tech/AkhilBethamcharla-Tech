@@ -16,13 +16,9 @@
 - JavaScript
 - SQL
 - Flask
-- Scikit-learn
 - Machine Learning
 - Artificial Intelligence
-- YOLO
 - OpenCV
-- Three.js
-- Ultralytics
 - Git & GitHub
 
 ## 📂 Projects
