@@ -135,10 +135,6 @@ Web application for managing battery stock, sales and warranty details.
 
 ## 📫 Connect With Me
 
-🔸 GitHub: https://github.com/YOUR-USERNAME
+🔸 GitHub: https://github.com/AkhilBethamcharla-BTech
 
----
-
-⭐ Thanks for visiting my profile!
-
-**Keep Learning | Keep Building | Keep Growing 🚀**
+🔸 LinkedIn: https://www.linkedin.com/in/akhil-bethamcharla-84383233a/
